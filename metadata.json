@@ -1,0 +1,5 @@
+{
+  "name": "Celestial Phase Explorer",
+  "description": "An interactive 3D simulation of the Earth-Moon system featuring real-time orbital mechanics, phase visualization, and AI-powered astronomical insights.",
+  "requestFramePermissions": []
+}
